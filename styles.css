@@ -67,7 +67,6 @@ section h2 {
 
 .name {
   margin: 0;
-  font: 400 clamp(3rem, min(17vw, 26vh), 16rem)/0.92 "Zen Tokyo Zoo", sans-serif;
   font: 400 clamp(3rem, min(17vw, 26svh), 16rem)/0.92 "Zen Tokyo Zoo", sans-serif; 
   text-transform: uppercase;
   white-space: nowrap;
@@ -185,6 +184,12 @@ section h2 {
 
   .hero-cutout--big { width: 80vw; right: -15vw; }
   .hero-cutout--small { display: none; }
+}
+
+@media (min-width: 768px) {
+  .name {
+    font-size: clamp(3rem, min(26svh, (100vw - min(32vw, 520px)) / 5.5), 16rem);
+  }
 }
 
 /* laptop */
